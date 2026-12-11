@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: ultra-premium-bot
+    env: docker
+    plan: free
+    region: frankfurt # Deploying in Europe is highly recommended for faster Telegram API connection
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: API_ID
+        value: "32094427"
+      - key: API_HASH
+        value: "81ad0d40c08b3616edcf457226b43c8c"
+      - key: BOT_TOKEN
+        value: "8975466594:AAGeGgI6R0rpq4p-q9CHxkX5zNQ2R9pA7FE"
+      - key: OWNER_ID
+        value: "1232259973"
+      - key: DB_CHANNEL_ID
+        value: "@urhvfjdhbd"
+      - key: SETTINGS_MSG_ID
+        value: "268"
+      - key: DB_MSG_ID
+        value: "3426"
